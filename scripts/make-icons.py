@@ -12,6 +12,7 @@ itself show up as notches or a second, mismatched curve. Only the README
 picture is rounded here, since GitHub shows it as it is.
 """
 import math
+import re
 
 import numpy as np
 from pathlib import Path
@@ -301,6 +302,13 @@ def save(draw, folder):
     for size, name in ((80, 'icon.png'), (130, 'largeIcon.png')):
         im = draw(size)
         im.resize((size, size), Image.LANCZOS).save(ROOT / folder / name, optimize=True)
+    # webOS paints the tile with iconColor, so keep it the same as the icon background
+    bg = '#%02x%02x%02x' % im.convert('RGB').getpixel((im.size[0] // 2, 2))
+    info = ROOT / folder / 'appinfo.json'
+    text, n = re.subn(r'"iconColor":\s*"#[0-9a-fA-F]{6}"', '"iconColor": "%s"' % bg, info.read_text())
+    if n != 1:
+        raise SystemExit('No iconColor in ' + str(info))
+    info.write_text(text)
 
 
 def main():
