@@ -15,7 +15,7 @@ A companion to [Home Helper](https://github.com/TheoGal/lg-homehelper), which
 makes the remote's Home button open a launcher of your choice. The tiles work
 with or without it.
 
-The apps are vibe-coded and tested on a C3 with webOS 26 (firmware 43.91.26)
+The apps are vibe-coded and tested on a C3 with webOS 26 (firmwares 43.21.96 and 43.22.04)
 and [Hearth](https://github.com/rudra-avatar/Hearth) as a launcher.
 
 ## Install
