@@ -25,7 +25,8 @@ SHORTCUTS = {
     'lgquicksettings': ['com.webos.app.quicksettings'],
     'lgnotifications': ['com.webos.app.notificationcenter'],
     'lglivetv': ['com.webos.app.livetv'],
-    'lgaccount': ['com.webos.app.lgaccount'],
+    # firmware 43.22.04 (C3) dropped com.webos.app.lgaccount; the overlay is LG's account panel
+    'lgaccount': ['com.webos.app.overlaymembership', 'com.webos.app.lgaccount'],
     # the voice app with the on-screen keyboard (as LG Home's search button), else plain search
     'lgsearch': [('com.webos.app.voice', {'activateType': 'mrcu', 'launchMode': 'vkb'}), 'com.webos.app.search'],
     # LG C3: only activateType "tvguide" opens the guide tab; other values froze the remote

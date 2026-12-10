@@ -52,7 +52,8 @@ so nothing keeps running. The app ids differ between webOS versions:
 LG Settings tries `com.palm.app.settings`, then `com.webos.app.settings`.
 LG Quick Settings opens `com.webos.app.quicksettings`, LG Notifications opens
 `com.webos.app.notificationcenter`, Live TV opens `com.webos.app.livetv` and
-LG Account opens `com.webos.app.lgaccount`.
+LG Account opens `com.webos.app.overlaymembership`, or `com.webos.app.lgaccount`
+on older firmware.
 
 Two tiles also pass launch parameters. LG Search opens `com.webos.app.voice`
 with `{"activateType":"mrcu","launchMode":"vkb"}` (search with the on-screen
